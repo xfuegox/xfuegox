@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-label="Omar · IT operations and monitoring">
+<defs>
+<linearGradient id="bg"><stop stop-color="#08141f"/><stop offset="1" stop-color="#103648"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#acecdc" opacity=".23"/></pattern>
+</defs>
+<rect width="1200" height="252" rx="22" fill="url(#bg)"/>
+<rect x="600" width="600" height="252" rx="22" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="56" y="128" fill="#f4f9ff" font-size="92" font-weight="700" letter-spacing="-3">Omar</text><text x="60" y="188" font-size="32" fill="#a9e9df">IT operations &amp; monitoring</text></g>
+<g fill="none" stroke="#79f2da" stroke-linecap="round" stroke-linejoin="round">
+<path opacity=".45" stroke-width="2" d="M612 135H1200M912 0V252"/>
+<circle cx="912" cy="135" r="104" opacity=".2" stroke-width="2"/>
+<circle cx="912" cy="135" r="80" opacity=".34" stroke-width="2"/>
+<path stroke-width="6" d="M660 135H743L756 109L774 158L788 135H868L886 94L912 182L942 56L962 135H1122"/>
+<circle cx="1122" cy="135" r="9" fill="#79f2da"/><circle cx="1122" cy="135" r="20" stroke-width="2" opacity=".45"/>
+</g></svg>
