@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="494" viewBox="0 0 920 494" role="img" aria-labelledby="title desc">
+<title id="title">SentinelDesk browser demo architecture</title>
+<desc id="desc">A simulated Kayako ticket and Icinga alert are matched locally. The evidence feeds both the Markdown report and the optional simulated analysis. If analysis fails, local checks remain available.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081520"/><stop offset="1" stop-color="#103244"/></linearGradient>
+  <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#80e6d0"/></marker>
+  <style>text{font-family:Arial,Helvetica,sans-serif;text-anchor:middle;fill:#f1f8ff;font-size:25px;font-weight:700}.note{font-size:21px;font-weight:400;fill:#c5dbe8}.key{font-family:monospace;font-size:21px;fill:#84f3dc}.line{fill:none;stroke:#80e6d0;stroke-width:3;marker-end:url(#tip)}</style>
+</defs>
+<rect width="920" height="494" rx="20" fill="url(#bg)"/>
+<g fill="#122c3e" stroke="#3c6075" stroke-width="1.5">
+<rect x="30" y="26" width="410" height="94" rx="14"/>
+<rect x="480" y="26" width="410" height="94" rx="14"/>
+<rect x="142" y="178" width="636" height="128" rx="16" fill="#103b40" stroke="#70d8c5"/>
+<rect x="30" y="364" width="410" height="104" rx="14"/>
+<rect x="480" y="364" width="410" height="104" rx="14"/>
+</g>
+<g class="line">
+<path d="M235 120V139Q235 149 245 149H320Q330 149 330 159V175"/>
+<path d="M685 120V139Q685 149 675 149H600Q590 149 590 159V175"/>
+<path d="M330 306V325Q330 335 320 335H245Q235 335 235 345V361"/>
+<path stroke-dasharray="7 5" d="M590 306V325Q590 335 600 335H675Q685 335 685 345V361"/>
+</g>
+<text x="235" y="65">Simulated Kayako ticket</text>
+<text x="235" y="98" class="key">SD-0501</text>
+<text x="685" y="65">Simulated Icinga alert</text>
+<text x="685" y="98" class="key">MON-005</text>
+<text x="460" y="218">Local matching rules</text>
+<text x="460" y="252" class="note">Same server and issue type · ±5 minutes</text>
+<text x="460" y="284" class="key">SD-0501 + MON-005</text>
+<text x="235" y="407">Markdown shift report</text>
+<text x="235" y="441" class="note">Keeps both IDs if analysis fails</text>
+<text x="685" y="407">Optional simulated analysis</text>
+<text x="685" y="441" class="note">Local checklist on failure</text>
+</svg>
