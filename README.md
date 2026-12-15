@@ -34,8 +34,33 @@ You can also paste CSV or JSON into the simulator for local testing. The [integr
 
 </details>
 
+### Technologies I use
+
+| Area | Tools | What I use them for |
+| --- | --- | --- |
+| Application | **Next.js · React · JavaScript · Tailwind CSS** | Build the ticket queue, filters and incident details. |
+| Testing | **Node.js · jsdom · Playwright** | Check matching rules, keyboard navigation and mobile layouts. |
+| Delivery | **esbuild · Netlify** | Package the standalone demo and host the public walkthrough. |
+
+### Architecture of the browser demo
+
+![Simulated Kayako and Icinga data feed local matching rules. The shift report keeps both IDs independently of the optional simulated analysis.](./sentineldesk-architecture.svg)
+
+The browser decides which alerts match before analysis starts. You can turn on **Simulate API failure** and still export the same evidence. No live help desk or monitoring account is connected.
+
 ### Where AI could help
 
 The demo simulates AI analysis. In [one separate live test](https://sentineldesk-ai.netlify.app/nemotron-run.json) with fictional data, NVIDIA Nemotron via OpenRouter suggested checking which volume had grown. My local checklist already covered that.
 
 My next question for Grok is whether it can suggest a useful check I missed and explain why it matters using only the matching alert. I’ve tested the adapter with mock responses. I haven’t received a live Grok answer yet.
+
+### Roadmap
+
+| Stage | Goal | How I’ll check it |
+| --- | --- | --- |
+| **Done** | Keep shift reports available during an outage. | Verified that the same ticket and alert IDs survive a simulated failure and appear in the export. |
+| **Next** | Compare Grok with the local checklist on the same fictional incident. | Look for one useful new check grounded in `MON-005`. Reject extra citations and unsupported claims about the cause. |
+| **Planned** | Test more cases with the local webhook simulator. | Replay duplicate alerts and alerts outside the time window, then check which ones reach the report. |
+| **Exploring** | Add read-only connectors for ticketing and monitoring tools. | Start with sample data and compare the results with the simulator before connecting a live system. |
+
+[See which integrations are simulated, experimental or planned →](https://sentineldesk-ai.netlify.app/#integrations)
